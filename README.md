@@ -1,5 +1,7 @@
 # STM32 Cortex-M + MQTT + OTA 物联网环境监测平台
 
+> **官网项目页（青畈小站）**：[STM32 校园物联网平台介绍](https://xspirt.online/portal/resource/iot-stm32-platform/) ｜ [青畈小站首页](https://xspirt.online)
+
 一套从设备端到云端的完整链路：STM32F103 采集温湿度、气压、姿态并驱动 OLED 显示，ESP8266 作为联网网关，通过 HTTP / MQTT 与云端交互；云端网页支持阈值下发、遥测历史曲线、固件管理与远程升级。
 
 ## 系统架构
